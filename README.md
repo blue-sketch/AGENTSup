@@ -38,7 +38,7 @@ a manager must decide). Every student gets different data. Please don't edit the
 | File | What it is |
 | --- | --- |
 | `support/tools.py` | **Done for you, don't change it.** The store's four tools, and a record of every call in `tools.calls` |
-| `support/agent.py` | **Yours.** The `handle()` function. Its docstring is the contract and the rules |
+| `support/agent.py` |  The `handle()` function. Its docstring is the contract and the rules |
 | `llm.py` | A small client for any OpenAI-compatible model with tool calling (Ollama or Azure for Students) |
 | `tests/` | Sample tests, and the start of your own test set |
 
